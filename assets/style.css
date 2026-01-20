@@ -1,0 +1,100 @@
+body{
+    background-color: #0F172A;
+    margin: 3rem 7rem;
+    font-size: larger;
+}
+.body{
+    background-color: #1E293B;
+    color: white;
+    border-radius: 20px;
+    padding: 3rem;
+}
+header{
+    text-align: center;
+}
+header > img{
+    border-radius: 3rem;
+}
+.box{
+    background-color: #0F172A;
+    padding: 1rem;
+    border-radius: 10px;
+}
+.skills{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.skills > .html{
+    background-color: orange;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}
+.skills > .css{
+    background-color: blue;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}.skills > .javascript{
+    background-color: orange;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}.skills > .react{
+    background-color: blue;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}
+.skills > .next{
+    background-color: black;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}
+.skills > .tailwind{
+    background-color: gray;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}
+.skills > .python{
+    background-color: blue;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}
+.skills > .cyber_security{
+    background-color: darkblue;
+    border-radius: 3rem;
+    padding: 10px;
+    text-align: center;
+}
+.projects{
+    display: flex;
+    flex-flow: wrap;
+    gap: 5rem;
+    justify-content: space-around;
+}
+.projects > .box2{
+    background-color: #0F172A;
+    padding: 1rem;
+    border-radius: 10px;   
+    width: 20rem;
+    text-align: center;
+}
+button{
+    background-color: #1E293B;
+}
+button:hover{
+    background-color: grey;
+    color: black;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+footer{
+    text-align: center;
+}
